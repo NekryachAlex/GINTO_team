@@ -169,3 +169,11 @@ python GINTO/evaluate.py GINTO/results/last.pth --output GINTO/evaluation
 `--split train` выбирает тела 1–12, `--split all` — все 15.
 Сохраняются `metrics.csv` с невязками PDE/ГУ и `polygon_<id>_fields.csv`
 с колонками x,y,u,v,p. Эти невязки не измеряют ошибку относительно COMSOL/FEM.
+## Исследование: число Рейнольдса на входе
+
+В `multipinn/GINTO/re_lora/` лежит отдельное исследование: обученная сеть Re=50
+расширяется на диапазон чисел Рейнольдса LoRA-адаптерами, управляемыми Re, без
+изменения её весов. Постановка, протокол, результаты и команды воспроизведения —
+в [README исследования](multipinn/GINTO/re_lora/README.md). Файлы основного
+обучения (`train_ginto.py`, `model.py`, `physics.py` и остальные) при этом не
+изменены.

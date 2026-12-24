@@ -1,0 +1,3 @@
+# In addition to ../../requirements-team.txt: needed only for the FEM reference (fem_reference.py, comsol.py).
+scikit-fem==12.0.2
+triangle==20250106
